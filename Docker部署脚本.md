@@ -1,5 +1,3 @@
-# Docker部署脚本
-
 用于部署各种服务的Docker脚本（主要是指docker-compose）。  
 
 ## 应用/服务列表
